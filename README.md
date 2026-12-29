@@ -19,7 +19,9 @@ No se expande el mapa hasta que ese tramo esté aprobado.
 ## Reglas
 
 - Escala 1:1 siempre. Medidas reales en metros.
-- Realistic low poly: proporciones reales, facetas planas, colores vivos, luz cálida.
+- Realista estilizado con detalle donde se mira, carretera, señales, vehículos e
+  interiores, y low poly cuidado en fondo, montaña y vegetación lejana.
+  Proporciones reales, colores vivos naturales, luz cálida, sombras suaves.
 - Distintivos que evocan la marca real con una alteración sutil, nunca el logo exacto.
 - Nada se da por hecho sin captura en el motor o prueba de conducción medida.
 - Presupuesto cero.
