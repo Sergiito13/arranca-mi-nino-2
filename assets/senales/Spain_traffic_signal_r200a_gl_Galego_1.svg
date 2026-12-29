@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.2"
+   width="192.412"
+   height="192.416"
+   id="svg2"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="Spain_traffic_signal_r200a_gl_Galego_1.svg">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     id="namedview20"
+     showgrid="false"
+     inkscape:object-paths="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-midpoints="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:bbox-paths="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:snap-center="true"
+     inkscape:zoom="3.469092"
+     inkscape:cx="65.200078"
+     inkscape:cy="105.53595"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g3174" />
+  <metadata
+     id="metadata3139">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs3137" />
+  <g
+     id="g3174">
+    <path
+       d="M 0,96.205 C 0,43.076 43.072,0 96.205,0 c 53.133,0 96.207,43.076 96.207,96.205 0,53.141 -43.074,96.211 -96.207,96.211 C 43.072,192.416 0,149.346 0,96.205"
+       id="path3107"
+       style="fill:#e41408" />
+    <path
+       d="m 25.652,96.205 c 0,-38.965 31.588,-70.549 70.553,-70.549 38.969,0 70.555,31.584 70.555,70.549 0,38.961 -31.586,70.551 -70.555,70.551 -38.965,0 -70.553,-31.59 -70.553,-70.551"
+       id="path3109"
+       style="fill:#ffffff" />
+    <g
+       style="font-style:normal;font-weight:normal;font-size:34.3283577px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="text3348-4">
+      <path
+         d="m 74.753995,115.72874 -6.625373,0 0,18.94925 -4.016418,0 0,-18.94925 -6.625373,0 0,-4.05075 17.267164,0 0,4.05075 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3514" />
+      <path
+         d="m 95.452386,123.07501 q 0,5.38955 -2.608955,8.7194 -2.574627,3.29552 -6.9,3.29552 -4.737313,0 -7.414925,-3.81044 -2.334329,-3.29553 -2.334329,-8.13582 0,-5.49254 2.608956,-8.65075 2.608955,-3.19254 7.140298,-3.19254 4.256716,0 6.865672,3.2612 2.643283,3.22686 2.643283,8.51343 z m -4.085074,0.0687 q 0,-3.63881 -1.441791,-5.69851 -1.407463,-2.0597 -3.98209,-2.0597 -2.608955,0 -4.085075,2.0597 -1.476119,2.0597 -1.476119,5.69851 0,3.67313 1.476119,5.76716 1.47612,2.0597 4.085075,2.0597 2.952239,0 4.325373,-2.57463 1.098508,-2.02537 1.098508,-5.25223 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3516" />
+      <path
+         d="m 114.91924,134.67799 -17.164174,0 0,-23 4.188064,0 0,18.8806 12.97611,0 0,4.1194 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3518" />
+      <path
+         d="m 134.92517,134.67799 -17.16418,0 0,-23 4.18806,0 0,18.8806 12.97612,0 0,4.1194 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3520" />
+    </g>
+    <g
+       style="font-style:normal;font-weight:normal;font-size:34.3283577px;line-height:125%;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       id="text3348">
+      <path
+         d="m 55.840144,72.846138 -6.591045,0 0,9.028358 -4.119403,0 0,-22.999999 10.573135,0 q 2.265671,0 3.947761,0.961194 3.535821,2.059701 3.535821,6.076119 0,4.325373 -3.535821,6.213433 -1.68209,0.720895 -3.810448,0.720895 z M 59.06701,65.91181 q 0,-1.338806 -0.892538,-2.128358 Q 57.281935,62.9939 55.771487,62.9939 l -6.522388,0 0,5.732835 6.522388,0 q 1.510448,0 2.402985,-0.755223 0.892538,-0.789553 0.892538,-2.059702 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3503" />
+      <path
+         d="m 83.107588,81.874496 -17.164179,0 0,-22.999999 16.786567,0 0,4.119403 -12.598507,0 0,4.291044 6.865671,0 0,4.18806 -6.865671,0 0,6.28209 12.976119,0 0,4.119402 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3505" />
+      <path
+         d="m 107.8165,81.874496 -4.46269,0 -2.23134,-5.389552 -10.023883,0 -2.265672,5.389552 -4.497015,0 9.680597,-22.999999 4.18806,0 9.611943,22.999999 z m -8.479107,-9.508955 -3.226866,-7.758208 -3.226865,7.758208 6.453731,0 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3507" />
+      <path
+         d="m 128.05735,81.874496 -4.84029,0 -5.14926,-8.13582 -5.08059,8.13582 -4.8403,0 7.51791,-12.083581 -6.86567,-10.916418 4.90895,0 4.3597,7.037313 4.3597,-7.037313 4.90896,0 -6.76269,10.916418 7.48358,12.083581 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3509" />
+      <path
+         d="m 147.28231,81.874496 -17.16418,0 0,-22.999999 16.78657,0 0,4.119403 -12.59851,0 0,4.291044 6.86567,0 0,4.18806 -6.86567,0 0,6.28209 12.97612,0 0,4.119402 z"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:'Highway Gothic Wide';-inkscape-font-specification:'Highway Gothic Wide';letter-spacing:-2.11977649px"
+         id="path3511" />
+    </g>
+    <path
+       d="m 46.496,104.229 c -4.428,0 -8.016,-3.594 -8.016,-8.023 0,-4.426 3.588,-8.014 8.016,-8.014 h 99.416 c 4.426,0 8.016,3.588 8.016,8.014 0,4.43 -3.59,8.023 -8.016,8.023 H 46.496"
+       id="path3111"
+       style="fill:#000000" />
+  </g>
+</svg>
