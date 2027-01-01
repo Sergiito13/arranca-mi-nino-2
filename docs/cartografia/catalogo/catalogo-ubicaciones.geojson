@@ -1,0 +1,4506 @@
+{
+ "type": "FeatureCollection",
+ "name": "catalogo-ubicaciones-la-palma",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.934534,
+     28.661725
+    ]
+   },
+   "properties": {
+    "id": "PAR-001",
+    "nombre": "Iglesia Las Angustias",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 430.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/11101296166",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.84294,
+     28.45568
+    ]
+   },
+   "properties": {
+    "id": "PAR-002",
+    "nombre": "El Faro",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 693.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10770944005",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.786688,
+     28.830051
+    ]
+   },
+   "properties": {
+    "id": "PAR-003",
+    "nombre": "Cruce La Fajana A",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 45.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12600620101",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.752418,
+     28.6218
+    ]
+   },
+   "properties": {
+    "id": "PAR-004",
+    "nombre": "Aeropuerto",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 163.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2092518476",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.962111,
+     28.814986
+    ]
+   },
+   "properties": {
+    "id": "PAR-005",
+    "nombre": "Bajada Callejoncitos",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 383.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13101653231",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.889205,
+     28.553556
+    ]
+   },
+   "properties": {
+    "id": "PAR-006",
+    "nombre": "El Remo",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 966.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12873269609",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.74709,
+     28.728576
+    ]
+   },
+   "properties": {
+    "id": "PAR-007",
+    "nombre": "Santa Lucía 1A",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Puntallana",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 13.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2093465376",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.966654,
+     28.736761
+    ]
+   },
+   "properties": {
+    "id": "PAR-008",
+    "nombre": "Casa Forestal A",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 1007.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13063275698",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.798756,
+     28.551761
+    ]
+   },
+   "properties": {
+    "id": "PAR-009",
+    "nombre": "Casa Zapata 1 B",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 229.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13355650028",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.871614,
+     28.802563
+    ]
+   },
+   "properties": {
+    "id": "PAR-010",
+    "nombre": "Cruz Del Castillo",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 366.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13261598482",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.832439,
+     28.64465
+    ]
+   },
+   "properties": {
+    "id": "PAR-011",
+    "nombre": "Refugio del Pilar",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 300.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1964070210",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.907028,
+     28.607894
+    ]
+   },
+   "properties": {
+    "id": "PAR-012",
+    "nombre": "Mariposa",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 24;210.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12855023821",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.776858,
+     28.67814
+    ]
+   },
+   "properties": {
+    "id": "PAR-013",
+    "nombre": "Valle de La Luna",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Breña Alta",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 449.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/8497365984",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.764037,
+     28.780455
+    ]
+   },
+   "properties": {
+    "id": "PAR-014",
+    "nombre": "Correos Los Galguitos A",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 29.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2093465646",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.899718,
+     28.766268
+    ]
+   },
+   "properties": {
+    "id": "PAR-015",
+    "nombre": "Centro de Visitantes del Roque de los Muchachos",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: sin documentar.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13093044687",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.873441,
+     28.502325
+    ]
+   },
+   "properties": {
+    "id": "PAR-016",
+    "nombre": "Hotel Princess",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 788.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/837656026",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.885915,
+     28.653143
+    ]
+   },
+   "properties": {
+    "id": "PAR-017",
+    "nombre": "Hermosilla Alto A",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 735.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12638523416",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.97576,
+     28.776808
+    ]
+   },
+   "properties": {
+    "id": "PAR-018",
+    "nombre": "Rotonda El Fayal",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Puntagorda",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 397.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1407128417",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.95099,
+     28.701241
+    ]
+   },
+   "properties": {
+    "id": "PAR-019",
+    "nombre": "Plaza El Jesús",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 420.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/704796782",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.913844,
+     28.808307
+    ]
+   },
+   "properties": {
+    "id": "PAR-020",
+    "nombre": "San Antonio B",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 916.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13103129157",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.825759,
+     28.509588
+    ]
+   },
+   "properties": {
+    "id": "PAR-021",
+    "nombre": "Pino de la Virgen",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 214.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10678411785",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.934832,
+     28.781355
+    ]
+   },
+   "properties": {
+    "id": "PAR-022",
+    "nombre": "Briesta",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 796.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13103230865",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.880541,
+     28.585367
+    ]
+   },
+   "properties": {
+    "id": "PAR-023",
+    "nombre": "Jedey B",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 642.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2834776659",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.781984,
+     28.589303
+    ]
+   },
+   "properties": {
+    "id": "PAR-024",
+    "nombre": "Casa Hermógenes",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 668.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2092417991",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.929953,
+     28.631974
+    ]
+   },
+   "properties": {
+    "id": "PAR-025",
+    "nombre": "Campo Futbol",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 809.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12912135827",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.838248,
+     28.829058
+    ]
+   },
+   "properties": {
+    "id": "PAR-026",
+    "nombre": "La Cancela",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 357.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/8540706744",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.789753,
+     28.639823
+    ]
+   },
+   "properties": {
+    "id": "PAR-027",
+    "nombre": "La Palmera",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Breña Alta",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 946.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12800505249",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.801071,
+     28.790027
+    ]
+   },
+   "properties": {
+    "id": "PAR-028",
+    "nombre": "Los Tilos",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 1052.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5792885962",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.903809,
+     28.632656
+    ]
+   },
+   "properties": {
+    "id": "PAR-029",
+    "nombre": "Cruz Chica B",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 846.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12625352966",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.904423,
+     28.576616
+    ]
+   },
+   "properties": {
+    "id": "PAR-030",
+    "nombre": "Playa Las Monjas",
+    "categoria": "Paradas de guagua",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada registrado en OpenStreetMap. Línea/sentido: 586.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12866915597",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de guagua: recoger/dejar pasajeros",
+    "vehiculos": "guagua",
+    "restricciones": "Parada en vía; respetar sentido y arcén",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.915951,
+     28.660613
+    ]
+   },
+   "properties": {
+    "id": "EST-001",
+    "nombre": "Estación de Guaguas de Los Llanos",
+    "categoria": "Estaciones de guaguas",
+    "subcategoria": "bus_station",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Estación registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/201172994",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Cabecera de líneas y misiones largas de guagua",
+    "vehiculos": "guagua",
+    "restricciones": "Maniobra amplia; dársenas",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.790332,
+     28.674208
+    ]
+   },
+   "properties": {
+    "id": "EST-002",
+    "nombre": "Hospital",
+    "categoria": "Estaciones de guaguas",
+    "subcategoria": "bus_station",
+    "municipio": "Breña Alta",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Estación registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/552312011",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Cabecera de líneas y misiones largas de guagua",
+    "vehiculos": "guagua",
+    "restricciones": "Maniobra amplia; dársenas",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.766335,
+     28.68189
+    ]
+   },
+   "properties": {
+    "id": "EST-003",
+    "nombre": "Estación de guaguas propuesta — Santa Cruz de La Palma",
+    "categoria": "Estaciones de guaguas",
+    "subcategoria": "estación",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: no se encontraron suficientes ubicaciones reales verificables en OSM para esta categoría; emplazamiento real apropiado en Santa Cruz de La Palma.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/29016705",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "baja",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Cabecera de líneas y misiones largas de guagua",
+    "vehiculos": "guagua",
+    "restricciones": "Maniobra amplia; dársenas",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.879915,
+     28.651404
+    ]
+   },
+   "properties": {
+    "id": "EST-004",
+    "nombre": "Estación de guaguas propuesta — El Paso",
+    "categoria": "Estaciones de guaguas",
+    "subcategoria": "estación",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: no se encontraron suficientes ubicaciones reales verificables en OSM para esta categoría; emplazamiento real apropiado en El Paso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/303081150",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "baja",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Cabecera de líneas y misiones largas de guagua",
+    "vehiculos": "guagua",
+    "restricciones": "Maniobra amplia; dársenas",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.97986,
+     28.770893
+    ]
+   },
+   "properties": {
+    "id": "EST-005",
+    "nombre": "Estación de guaguas propuesta — Puntagorda",
+    "categoria": "Estaciones de guaguas",
+    "subcategoria": "estación",
+    "municipio": "Puntagorda",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: no se encontraron suficientes ubicaciones reales verificables en OSM para esta categoría; emplazamiento real apropiado en Puntagorda.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/303094896",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "baja",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Cabecera de líneas y misiones largas de guagua",
+    "vehiculos": "guagua",
+    "restricciones": "Maniobra amplia; dársenas",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.942544,
+     28.663876
+    ]
+   },
+   "properties": {
+    "id": "TAX-001",
+    "nombre": "Parada de taxi sin nombre en OSM (Tijarafe)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2570751472",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.843306,
+     28.493944
+    ]
+   },
+   "properties": {
+    "id": "TAX-002",
+    "nombre": "Parada de taxi sin nombre en OSM (Fuencaliente de La Palma)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2092347031",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.838199,
+     28.829009
+    ]
+   },
+   "properties": {
+    "id": "TAX-003",
+    "nombre": "Parada de taxi sin nombre en OSM (Barlovento)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/8540715406",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.758522,
+     28.648753
+    ]
+   },
+   "properties": {
+    "id": "TAX-004",
+    "nombre": "Parada de taxi sin nombre en OSM (Breña Baja)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/9642928642",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.909806,
+     28.586689
+    ]
+   },
+   "properties": {
+    "id": "TAX-005",
+    "nombre": "Aceshuttle",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "Calle Mauricio Duque Camacho, 27, Puerto Naos",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2495507001",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.85686,
+     28.697451
+    ]
+   },
+   "properties": {
+    "id": "TAX-006",
+    "nombre": "Parada de taxi sin nombre en OSM (El Paso)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2582186714",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.836494,
+     28.614151
+    ]
+   },
+   "properties": {
+    "id": "TAX-007",
+    "nombre": "Refugio El Pilar",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2568825583",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.881108,
+     28.651523
+    ]
+   },
+   "properties": {
+    "id": "TAX-008",
+    "nombre": "Parada de taxi sin nombre en OSM (El Paso)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1133171560",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.910127,
+     28.685192
+    ]
+   },
+   "properties": {
+    "id": "TAX-009",
+    "nombre": "Shuttle Brecitos",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/287904693",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.78003,
+     28.607063
+    ]
+   },
+   "properties": {
+    "id": "TAX-010",
+    "nombre": "Parada de taxi sin nombre en OSM (Villa de Mazo)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/6328373973",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.761365,
+     28.687835
+    ]
+   },
+   "properties": {
+    "id": "TAX-011",
+    "nombre": "Parada de taxi sin nombre en OSM (Santa Cruz de La Palma)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12926703006",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.913945,
+     28.65917
+    ]
+   },
+   "properties": {
+    "id": "TAX-012",
+    "nombre": "Parada de taxi sin nombre en OSM (Los Llanos de Aridane)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13071778220",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.853126,
+     28.654572
+    ]
+   },
+   "properties": {
+    "id": "TAX-013",
+    "nombre": "Parada de taxi sin nombre en OSM (El Paso)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13100020144",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.945195,
+     28.651034
+    ]
+   },
+   "properties": {
+    "id": "TAX-014",
+    "nombre": "Parada de taxi sin nombre en OSM (Tazacorte)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10790994830",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.909833,
+     28.587509
+    ]
+   },
+   "properties": {
+    "id": "TAX-015",
+    "nombre": "Parada de taxi sin nombre en OSM (Los Llanos de Aridane)",
+    "categoria": "Paradas de taxi",
+    "subcategoria": "taxi",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Parada de taxi registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1425018290",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de taxi",
+    "vehiculos": "taxi, turismo",
+    "restricciones": "Zona reservada; no bloquear",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.942547,
+     28.664655
+    ]
+   },
+   "properties": {
+    "id": "APA-001",
+    "nombre": "El Time",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/131386202",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.843232,
+     28.455457
+    ]
+   },
+   "properties": {
+    "id": "APA-002",
+    "nombre": "Faro de Fuencaliente",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/33289915",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.76206,
+     28.807197
+    ]
+   },
+   "properties": {
+    "id": "APA-003",
+    "nombre": "El Charco",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1159853839",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.770875,
+     28.634261
+    ]
+   },
+   "properties": {
+    "id": "APA-004",
+    "nombre": "hjg",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/294139947",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.907299,
+     28.805706
+    ]
+   },
+   "properties": {
+    "id": "APA-005",
+    "nombre": "La Zarza",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/366098477",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.856546,
+     28.69789
+    ]
+   },
+   "properties": {
+    "id": "APA-006",
+    "nombre": "Mirador de la Cumbrecita",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/366109967",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.88515,
+     28.754587
+    ]
+   },
+   "properties": {
+    "id": "APA-007",
+    "nombre": "Roque de los Muchachos",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/38062290",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.881463,
+     28.651014
+    ]
+   },
+   "properties": {
+    "id": "APA-008",
+    "nombre": "HiperDino",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/35814065",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.767088,
+     28.680302
+    ]
+   },
+   "properties": {
+    "id": "APA-009",
+    "nombre": "Puerto",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/45819539",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.909499,
+     28.685748
+    ]
+   },
+   "properties": {
+    "id": "APA-010",
+    "nombre": "Caldera de Taburiente",
+    "categoria": "Aparcamientos públicos",
+    "subcategoria": "parking",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Aparcamiento registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/45852112",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Aparcar, cambiar de vehículo, inicio de misiones",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Plazas y gálibo según sitio",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.933197,
+     28.661542
+    ]
+   },
+   "properties": {
+    "id": "GAR-001",
+    "nombre": "Garaje del jugador propuesto — Los Llanos de Aridane",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/55759321",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.78241,
+     28.83964
+    ]
+   },
+   "properties": {
+    "id": "GAR-002",
+    "nombre": "Garaje del jugador propuesto — Barlovento",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1180187962",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.850468,
+     28.460638
+    ]
+   },
+   "properties": {
+    "id": "GAR-003",
+    "nombre": "Garaje del jugador propuesto — Fuencaliente de La Palma",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/33289984",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.964538,
+     28.82575
+    ]
+   },
+   "properties": {
+    "id": "GAR-004",
+    "nombre": "Garaje del jugador propuesto — Garafía",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/402097990",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.753363,
+     28.617881
+    ]
+   },
+   "properties": {
+    "id": "GAR-005",
+    "nombre": "Garaje del jugador propuesto — Villa de Mazo",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1425313131",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.828951,
+     28.732701
+    ]
+   },
+   "properties": {
+    "id": "GAR-006",
+    "nombre": "Garaje del jugador propuesto — Santa Cruz de La Palma",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13990203637",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.893246,
+     28.557154
+    ]
+   },
+   "properties": {
+    "id": "GAR-007",
+    "nombre": "Garaje del jugador propuesto — Los Llanos de Aridane",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1341277698",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.989878,
+     28.739886
+    ]
+   },
+   "properties": {
+    "id": "GAR-008",
+    "nombre": "Garaje del jugador propuesto — Tijarafe",
+    "categoria": "Garajes del jugador",
+    "subcategoria": "parking",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en aparcamiento real existente; no es un garaje público existente.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/623766172",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Guardar y cambiar vehículos del jugador",
+    "vehiculos": "turismo, taxi, furgoneta, camión",
+    "restricciones": "Propuesta: acceso a verificar en el modelado",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.917534,
+     28.65372
+    ]
+   },
+   "properties": {
+    "id": "TAL-001",
+    "nombre": "Taller Lolo",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "Calle Guayafanta, 87",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5108620222",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.773076,
+     28.81121
+    ]
+   },
+   "properties": {
+    "id": "TAL-002",
+    "nombre": "Hyundai",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10761369405",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.860108,
+     28.496604
+    ]
+   },
+   "properties": {
+    "id": "TAL-003",
+    "nombre": "Taller Felgar",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/14354788453",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.764789,
+     28.662555
+    ]
+   },
+   "properties": {
+    "id": "TAL-004",
+    "nombre": "Taller TodometalDG",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1684715571",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.881105,
+     28.650337
+    ]
+   },
+   "properties": {
+    "id": "TAL-005",
+    "nombre": "Atlantico",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10768996605",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.760032,
+     28.700711
+    ]
+   },
+   "properties": {
+    "id": "TAL-006",
+    "nombre": "Talleres Garnier",
+    "categoria": "Talleres de reparación y personalización",
+    "subcategoria": "car_repair",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Taller registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/13201021867",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Reparar y personalizar vehículos",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Acceso de taller; horario comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.916289,
+     28.652903
+    ]
+   },
+   "properties": {
+    "id": "CON-001",
+    "nombre": "Toyomotor",
+    "categoria": "Concesionarios",
+    "subcategoria": "car",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Concesionario registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/844500762",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Comprar vehículos",
+    "vehiculos": "turismo, taxi",
+    "restricciones": "Exposición; acceso comercial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.759993,
+     28.686975
+    ]
+   },
+   "properties": {
+    "id": "CON-002",
+    "nombre": "Ángel Motor",
+    "categoria": "Concesionarios",
+    "subcategoria": "car",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Concesionario registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12902902935",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Comprar vehículos",
+    "vehiculos": "turismo, taxi",
+    "restricciones": "Exposición; acceso comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.787932,
+     28.673686
+    ]
+   },
+   "properties": {
+    "id": "CON-003",
+    "nombre": "Toyoservicio",
+    "categoria": "Concesionarios",
+    "subcategoria": "car",
+    "municipio": "Breña Alta",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Concesionario registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/247596975",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Comprar vehículos",
+    "vehiculos": "turismo, taxi",
+    "restricciones": "Exposición; acceso comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.764175,
+     28.661956
+    ]
+   },
+   "properties": {
+    "id": "CON-004",
+    "nombre": "La Palma Wagen",
+    "categoria": "Concesionarios",
+    "subcategoria": "car",
+    "municipio": "Breña Baja",
+    "direccion_zona": "Urbanizacion Urpar, 63 bajo, Breña Baja",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Concesionario registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/3198835532",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Comprar vehículos",
+    "vehiculos": "turismo, taxi",
+    "restricciones": "Exposición; acceso comercial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.942348,
+     28.663519
+    ]
+   },
+   "properties": {
+    "id": "MIR-001",
+    "nombre": "Mirador El Time",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/309482963",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.841018,
+     28.453054
+    ]
+   },
+   "properties": {
+    "id": "MIR-002",
+    "nombre": "Mirador de la Punta de Fuencaliente",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/8361607518",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.773873,
+     28.830976
+    ]
+   },
+   "properties": {
+    "id": "MIR-003",
+    "nombre": "Puerto de Talavera",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5760513533",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.964392,
+     28.82576
+    ]
+   },
+   "properties": {
+    "id": "MIR-004",
+    "nombre": "Mirador El Serradero",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/6252395236",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.758966,
+     28.617832
+    ]
+   },
+   "properties": {
+    "id": "MIR-005",
+    "nombre": "Mirador del Aeropuerto",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1128262797",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.881657,
+     28.751603
+    ]
+   },
+   "properties": {
+    "id": "MIR-006",
+    "nombre": "Mirador Espigón del Roque",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/415252241",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.744732,
+     28.741283
+    ]
+   },
+   "properties": {
+    "id": "MIR-007",
+    "nombre": "Mirador Literario Günter Grass",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Puntallana",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12509926024",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.839189,
+     28.541444
+    ]
+   },
+   "properties": {
+    "id": "MIR-008",
+    "nombre": "Mirador Volcan de Martin",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1553913213",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.91057,
+     28.591931
+    ]
+   },
+   "properties": {
+    "id": "MIR-009",
+    "nombre": "Mirrador de Puerto Naos",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/416860057",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.967696,
+     28.747131
+    ]
+   },
+   "properties": {
+    "id": "MIR-010",
+    "nombre": "Mirador Barranco de Garome",
+    "categoria": "Miradores",
+    "subcategoria": "viewpoint",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Mirador registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/304878469",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino turístico, foto y pausa de ruta",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Aparcamiento limitado en algunos",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.934545,
+     28.642898
+    ]
+   },
+   "properties": {
+    "id": "TUR-001",
+    "nombre": "Museo del Mojo",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "museum",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/945652782",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.789181,
+     28.842959
+    ]
+   },
+   "properties": {
+    "id": "TUR-002",
+    "nombre": "Mirador Literario Sanmao y José María",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "attraction",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/679575653",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.850662,
+     28.459834
+    ]
+   },
+   "properties": {
+    "id": "TUR-003",
+    "nombre": "Fuente Santa",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "attraction",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1374251852",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.976241,
+     28.789208
+    ]
+   },
+   "properties": {
+    "id": "TUR-004",
+    "nombre": "Museo de Interpretación del Gofio (MIGO)",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "museum",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/464985259",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.762232,
+     28.68726
+    ]
+   },
+   "properties": {
+    "id": "TUR-005",
+    "nombre": "Museo Insular de Bellas Artes, Ciencias Naturales y Etnografía",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "museum",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/945024320",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.776873,
+     28.578042
+    ]
+   },
+   "properties": {
+    "id": "TUR-006",
+    "nombre": "Parque Arqueologico de Belmaco",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "attraction",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1347103077",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.883753,
+     28.727229
+    ]
+   },
+   "properties": {
+    "id": "TUR-007",
+    "nombre": "Petroglifos",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "attraction",
+    "municipio": "El Paso",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/600061695",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.898179,
+     28.57324
+    ]
+   },
+   "properties": {
+    "id": "TUR-008",
+    "nombre": "Los Baños del Charco Verde",
+    "categoria": "Lugares turísticos",
+    "subcategoria": "attraction",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Lugar turístico registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/6373793674",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y visitas",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Horarios de visita",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.915922,
+     28.652944
+    ]
+   },
+   "properties": {
+    "id": "ALM-001",
+    "nombre": "El Nuevo Almacén",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "wholesale",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1195751303",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.804054,
+     28.828123
+    ]
+   },
+   "properties": {
+    "id": "ALM-002",
+    "nombre": "Correos",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "post_office",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/10307586110",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.760407,
+     28.690203
+    ]
+   },
+   "properties": {
+    "id": "ALM-003",
+    "nombre": "Palmaplast",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "wholesale",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12959887549",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.944957,
+     28.830185
+    ]
+   },
+   "properties": {
+    "id": "ALM-004",
+    "nombre": "Oficina de Correos",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "post_office",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/415254409",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.955862,
+     28.711233
+    ]
+   },
+   "properties": {
+    "id": "ALM-005",
+    "nombre": "Post",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "post_office",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/689484909",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.769896,
+     28.646378
+    ]
+   },
+   "properties": {
+    "id": "ALM-006",
+    "nombre": "Ivega",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "trade",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/293173985",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.877212,
+     28.646811
+    ]
+   },
+   "properties": {
+    "id": "ALM-007",
+    "nombre": "Parque empresarial",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "almacén/reparto",
+    "municipio": "El Paso",
+    "direccion_zona": "Avenida Venezuela, 1, El Paso",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/400437854",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.788802,
+     28.674171
+    ]
+   },
+   "properties": {
+    "id": "ALM-008",
+    "nombre": "Zona Industrial Buenavista",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "almacén/reparto",
+    "municipio": "Breña Alta",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/relation/14446097",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.933062,
+     28.640607
+    ]
+   },
+   "properties": {
+    "id": "ALM-009",
+    "nombre": "Oficina de Correos",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "post_office",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/702681506",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.913519,
+     28.658918
+    ]
+   },
+   "properties": {
+    "id": "ALM-010",
+    "nombre": "Oficina de Correos",
+    "categoria": "Almacenes y centros de reparto",
+    "subcategoria": "post_office",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Almacén/reparto registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2088653392",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger y entregar mercancía",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Carga/descarga; acceso industrial",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.927715,
+     28.655055
+    ]
+   },
+   "properties": {
+    "id": "FIN-001",
+    "nombre": "Cupalma B",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "bus_stop",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/697135379",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.772863,
+     28.800899
+    ]
+   },
+   "properties": {
+    "id": "FIN-002",
+    "nombre": "Europlátano",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "plátano",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5792885793",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.870459,
+     28.496047
+    ]
+   },
+   "properties": {
+    "id": "FIN-003",
+    "nombre": "Almacén Cupalma 2 B",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "bus_stop",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12833388163",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.765381,
+     28.662818
+    ]
+   },
+   "properties": {
+    "id": "FIN-004",
+    "nombre": "Cooperativa Cupalma",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "farm",
+    "municipio": "Breña Baja",
+    "direccion_zona": "Calle El Fuerte, 64",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/290891084",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.907028,
+     28.584819
+    ]
+   },
+   "properties": {
+    "id": "FIN-005",
+    "nombre": "Eco Finca Platano Lógico",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "plátano",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/38708574",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.912721,
+     28.631963
+    ]
+   },
+   "properties": {
+    "id": "FIN-006",
+    "nombre": "Cooperativa Volcán de San Juan",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "plátano",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "Carretera La Laguna - Tazacorte, 61, Los Llanos de Aridane",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/992736220",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.944085,
+     28.673942
+    ]
+   },
+   "properties": {
+    "id": "FIN-007",
+    "nombre": "Cooperativa La Prosperidad",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "plátano",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/131386200",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.778433,
+     28.635899
+    ]
+   },
+   "properties": {
+    "id": "FIN-008",
+    "nombre": "Finca Amado 2",
+    "categoria": "Fincas y empaquetadoras de plátanos",
+    "subcategoria": "bus_stop",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Empresa/cooperativa agrícola registrada en OpenStreetMap; punto de llegada a verificar en acceso.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12985367949",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Recoger cajas de plátanos",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Acceso agrícola/industrial; no invadir finca",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.945227,
+     28.65151
+    ]
+   },
+   "properties": {
+    "id": "SER-001",
+    "nombre": "Policia Local",
+    "categoria": "Centros de servicios públicos",
+    "subcategoria": "police",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Servicio público registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1941650075",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de servicio y destino de pasajeros",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Acceso institucional; urgencias",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.802762,
+     28.829871
+    ]
+   },
+   "properties": {
+    "id": "SER-002",
+    "nombre": "Policia Local",
+    "categoria": "Centros de servicios públicos",
+    "subcategoria": "police",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Servicio público registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/942750339",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de servicio y destino de pasajeros",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Acceso institucional; urgencias",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.845204,
+     28.494776
+    ]
+   },
+   "properties": {
+    "id": "SER-003",
+    "nombre": "Ayuntamiento de Fuencaliente de La Palma",
+    "categoria": "Centros de servicios públicos",
+    "subcategoria": "townhall",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Servicio público registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/3866740365",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de servicio y destino de pasajeros",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Acceso institucional; urgencias",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.77019,
+     28.677604
+    ]
+   },
+   "properties": {
+    "id": "SER-004",
+    "nombre": "Policía Local",
+    "categoria": "Centros de servicios públicos",
+    "subcategoria": "police",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Servicio público registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2075552559",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de servicio y destino de pasajeros",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Acceso institucional; urgencias",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.945139,
+     28.829881
+    ]
+   },
+   "properties": {
+    "id": "SER-005",
+    "nombre": "Ayuntamiento de la Villa de Garafia",
+    "categoria": "Centros de servicios públicos",
+    "subcategoria": "townhall",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Servicio público registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/393120317",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Misiones de servicio y destino de pasajeros",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Acceso institucional; urgencias",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.945968,
+     28.65165
+    ]
+   },
+   "properties": {
+    "id": "PUE-001",
+    "nombre": "Puerto de Tazacorte",
+    "categoria": "Puntos de traslado de puerto y aeropuerto",
+    "subcategoria": "puerto/aeropuerto",
+    "municipio": "Tazacorte",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Punto de traslado puerto/aeropuerto registrado en OpenStreetMap; usar solo zona pública.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/285637626",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Traslados de pasajeros y carga",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Zonas controladas; solo zona pública",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.755235,
+     28.626688
+    ]
+   },
+   "properties": {
+    "id": "PUE-002",
+    "nombre": "Aeropuerto de La Palma",
+    "categoria": "Puntos de traslado de puerto y aeropuerto",
+    "subcategoria": "puerto/aeropuerto",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Punto de traslado puerto/aeropuerto registrado en OpenStreetMap; usar solo zona pública.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/95712335",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Traslados de pasajeros y carga",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Zonas controladas; solo zona pública",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.765566,
+     28.67713
+    ]
+   },
+   "properties": {
+    "id": "PUE-003",
+    "nombre": "Muelle de Santa Cruz de La Palma",
+    "categoria": "Puntos de traslado de puerto y aeropuerto",
+    "subcategoria": "ferry_terminal",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Punto de traslado puerto/aeropuerto registrado en OpenStreetMap; usar solo zona pública.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/194707385",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Traslados de pasajeros y carga",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Zonas controladas; solo zona pública",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.766916,
+     28.679304
+    ]
+   },
+   "properties": {
+    "id": "PUE-004",
+    "nombre": "Marina La Palma",
+    "categoria": "Puntos de traslado de puerto y aeropuerto",
+    "subcategoria": "puerto/aeropuerto",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Punto de traslado puerto/aeropuerto registrado en OpenStreetMap; usar solo zona pública.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/194707384",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Traslados de pasajeros y carga",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Zonas controladas; solo zona pública",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.767011,
+     28.675914
+    ]
+   },
+   "properties": {
+    "id": "PUE-005",
+    "nombre": "Puerto de Santa Cruz de La Palma",
+    "categoria": "Puntos de traslado de puerto y aeropuerto",
+    "subcategoria": "puerto/aeropuerto",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Punto de traslado puerto/aeropuerto registrado en OpenStreetMap; usar solo zona pública.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/1197460321",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Traslados de pasajeros y carga",
+    "vehiculos": "turismo, taxi, guagua, furgoneta",
+    "restricciones": "Zonas controladas; solo zona pública",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.936824,
+     28.674225
+    ]
+   },
+   "properties": {
+    "id": "COM-001",
+    "nombre": "Competición propuesta — salida Miradores de La Cabezadas",
+    "categoria": "Puntos de competición",
+    "subcategoria": "viewpoint",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/493621916",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.78631,
+     28.838495
+    ]
+   },
+   "properties": {
+    "id": "COM-002",
+    "nombre": "Competición propuesta — salida Mirador de La Montañeta",
+    "categoria": "Puntos de competición",
+    "subcategoria": "viewpoint",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5282433485",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.851463,
+     28.482881
+    ]
+   },
+   "properties": {
+    "id": "COM-003",
+    "nombre": "Competición propuesta — salida Mirador Volcán de San Antonio",
+    "categoria": "Puntos de competición",
+    "subcategoria": "viewpoint",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/370573969",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.75814,
+     28.638524
+    ]
+   },
+   "properties": {
+    "id": "COM-004",
+    "nombre": "Competición propuesta — salida Mirador del Aeropuerto",
+    "categoria": "Puntos de competición",
+    "subcategoria": "viewpoint",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/913994288",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.947735,
+     28.822572
+    ]
+   },
+   "properties": {
+    "id": "COM-005",
+    "nombre": "Competición propuesta — salida Mirador de la paz",
+    "categoria": "Puntos de competición",
+    "subcategoria": "viewpoint",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/12676923309",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.746558,
+     28.737967
+    ]
+   },
+   "properties": {
+    "id": "COM-006",
+    "nombre": "Competición propuesta — salida Puntallana",
+    "categoria": "Puntos de competición",
+    "subcategoria": "competición propuesta",
+    "municipio": "Puntallana",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/583218036",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Eventos cronometrados sobre trazado real cerrado",
+    "vehiculos": "turismo",
+    "restricciones": "Ficticio: trazado cerrado al tráfico en evento",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.936715,
+     28.674521
+    ]
+   },
+   "properties": {
+    "id": "DES-001",
+    "nombre": "Desafío propuesto — Miradores de Las Cabezadas",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/493621917",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.848338,
+     28.486308
+    ]
+   },
+   "properties": {
+    "id": "DES-002",
+    "nombre": "Desafío propuesto — Mirador Astronómico Volcán de San Antonio",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2092346728",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.763317,
+     28.809633
+    ]
+   },
+   "properties": {
+    "id": "DES-003",
+    "nombre": "Desafío propuesto — Puerto Espíndola",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "desafío propuesto",
+    "municipio": "San Andrés y Sauces",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/285664662",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.944161,
+     28.830998
+    ]
+   },
+   "properties": {
+    "id": "DES-004",
+    "nombre": "Desafío propuesto — Mirador el Chorro",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2808463859",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.760459,
+     28.643842
+    ]
+   },
+   "properties": {
+    "id": "DES-005",
+    "nombre": "Desafío propuesto — Mirador de Risco Alto",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Breña Baja",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1572837451",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.885319,
+     28.754735
+    ]
+   },
+   "properties": {
+    "id": "DES-006",
+    "nombre": "Desafío propuesto — Mirador del Roque Los Muchachos",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Garafía",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5792885561",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.837433,
+     28.579175
+    ]
+   },
+   "properties": {
+    "id": "DES-007",
+    "nombre": "Desafío propuesto — Mirador de Duraznero",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/1553913247",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.975789,
+     28.755627
+    ]
+   },
+   "properties": {
+    "id": "DES-008",
+    "nombre": "Desafío propuesto — Mirador de la Gracias",
+    "categoria": "Desafíos de conducción",
+    "subcategoria": "viewpoint",
+    "municipio": "Puntagorda",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO: actividad ficticia sobre trazado/entorno real; no es un evento oficial documentado. Trazado cerrado al tráfico durante el evento.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/2965548022",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Desafíos de precisión/derrape/entrega",
+    "vehiculos": "turismo, taxi, furgoneta",
+    "restricciones": "Ficticio: actividad del juego",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.916386,
+     28.658797
+    ]
+   },
+   "properties": {
+    "id": "GRU-001",
+    "nombre": "Base de asistencia propuesta — Disa",
+    "categoria": "Bases de asistencia y grúas",
+    "subcategoria": "fuel",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en estación de servicio real existente como base de grúa; no consta como base de grúas.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/700738740",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Recoger vehículos averiados",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Base propuesta o taller real según fila",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.80337,
+     28.831701
+    ]
+   },
+   "properties": {
+    "id": "GRU-002",
+    "nombre": "Base de asistencia propuesta — Estación de Servicio Shell Barlovento",
+    "categoria": "Bases de asistencia y grúas",
+    "subcategoria": "fuel",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en estación de servicio real existente como base de grúa; no consta como base de grúas.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/842971884",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Recoger vehículos averiados",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Base propuesta o taller real según fila",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.835078,
+     28.50104
+    ]
+   },
+   "properties": {
+    "id": "GRU-003",
+    "nombre": "Base de asistencia propuesta — PCAN",
+    "categoria": "Bases de asistencia y grúas",
+    "subcategoria": "fuel",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "CARRETERA LP2 FUENCALIENTE KM 24.6",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en estación de servicio real existente como base de grúa; no consta como base de grúas.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/287006523",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Recoger vehículos averiados",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Base propuesta o taller real según fila",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.752695,
+     28.619068
+    ]
+   },
+   "properties": {
+    "id": "GRU-004",
+    "nombre": "Base de asistencia propuesta — Disa",
+    "categoria": "Bases de asistencia y grúas",
+    "subcategoria": "fuel",
+    "municipio": "Villa de Mazo",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "PROPUESTA PARA EL JUEGO en estación de servicio real existente como base de grúa; no consta como base de grúas.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/287006484",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "PROPUESTA",
+    "utilidad_jugable": "Recoger vehículos averiados",
+    "vehiculos": "furgoneta, camión",
+    "restricciones": "Base propuesta o taller real según fila",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.916101,
+     28.658259
+    ]
+   },
+   "properties": {
+    "id": "HOT-001",
+    "nombre": "Valle Aridane",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "Glorieta Castillo Olivares, 3",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/4592356724",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.805332,
+     28.822137
+    ]
+   },
+   "properties": {
+    "id": "HOT-002",
+    "nombre": "La Palma Romántica Hotel",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Barlovento",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/5202662480",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.82553,
+     28.498729
+    ]
+   },
+   "properties": {
+    "id": "HOT-003",
+    "nombre": "Villa los Torres II",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/8357179117",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.759878,
+     28.687449
+    ]
+   },
+   "properties": {
+    "id": "HOT-004",
+    "nombre": "Aparthotel Castillete",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Santa Cruz de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/700363239",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.909121,
+     28.582364
+    ]
+   },
+   "properties": {
+    "id": "HOT-005",
+    "nombre": "Meliá La Palma",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Los Llanos de Aridane",
+    "direccion_zona": "Puerto Naos, La Palma",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/79759777",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "alta"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.774792,
+     28.635342
+    ]
+   },
+   "properties": {
+    "id": "HOT-006",
+    "nombre": "Apartments Hotel Los Molinos",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Breña Baja",
+    "direccion_zona": "Finca Amado, 82",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/188212102",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.873409,
+     28.502816
+    ]
+   },
+   "properties": {
+    "id": "HOT-007",
+    "nombre": "La Palma & Teneguía Princess",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Fuencaliente de La Palma",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/node/9209650191",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "alta",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "media"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -17.951812,
+     28.659158
+    ]
+   },
+   "properties": {
+    "id": "HOT-008",
+    "nombre": "La Flamenca",
+    "categoria": "Hoteles y alojamientos",
+    "subcategoria": "hotel",
+    "municipio": "Tijarafe",
+    "direccion_zona": "sin dirección en la fuente",
+    "lat_acceso": "",
+    "lon_acceso": "",
+    "descripcion": "Hotel registrado en OpenStreetMap.",
+    "fuente": "OpenStreetMap (Overpass API)",
+    "enlace": "https://www.openstreetmap.org/way/245087224",
+    "fecha_comprobacion": "2026-12-31",
+    "confianza": "media",
+    "tipo": "REAL",
+    "utilidad_jugable": "Destino de pasajeros y descanso",
+    "vehiculos": "turismo, taxi, guagua",
+    "restricciones": "Acceso de huéspedes; marquesina",
+    "prioridad": "alta"
+   }
+  }
+ ]
+}
