@@ -58,3 +58,25 @@ reales, las imágenes de referencia fijan el estilo, no la geografía.
   ubicaciones, solo se agrupan.
 - Sin radio y sin motivos decorativos; premium, limpio y legible a
   cualquier zoom.
+
+## Tabla oficial de filtros
+
+Aprobada por Sergio el 1 de enero de 2027. El diseño tiene 8 filtros y el
+catálogo 17 categorías; cada categoría queda asignada a un solo filtro
+para que ninguna ubicación se pierda al filtrar:
+
+| Filtro del mapa | Categorías del catálogo | Puntos |
+| --- | --- | ---: |
+| Guaguas | Paradas de guagua (30) + Estaciones de guaguas (5) | 35 |
+| Taxis | Paradas de taxi (15) | 15 |
+| Garajes | Garajes del jugador (8) + Aparcamientos públicos (10) | 18 |
+| Talleres | Talleres de reparación y personalización (6) + Concesionarios (4) + Bases de asistencia y grúas (4) | 14 |
+| Repartos | Almacenes y centros de reparto (10) + Fincas y empaquetadoras de plátanos (8) + Puntos de traslado de puerto y aeropuerto (5) | 23 |
+| Miradores | Miradores (10) + Lugares turísticos (8) | 18 |
+| Competiciones | Puntos de competición (6) + Desafíos de conducción (8) | 14 |
+| Servicios | Centros de servicios públicos (5) + Hoteles y alojamientos (8) | 13 |
+| **Todos** | **17 categorías** | **150** |
+
+Regla: el filtro actúa sobre el grupo, pero el icono y la tarjeta de cada
+ubicación conservan su categoría exacta del catálogo. Así «Todos · 150»
+cuadra siempre.
